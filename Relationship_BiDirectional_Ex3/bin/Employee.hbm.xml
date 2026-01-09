@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="bista.loken.hibernate.Employee" table="Emp">
+		<id name="empNo" column="emp_no" />
+		<property name="empName" column="emp_name" />
+		<property name="empSal" column="emp_sal" />
+		<many-to-one name="dept" column="dno" class="bista.loken.hibernate.Department" cascade="save-update" lazy="false" />
+	</class>
+
+</hibernate-mapping>

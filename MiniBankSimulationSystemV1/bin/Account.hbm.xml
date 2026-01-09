@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="system.bank.simulation.Account" table="Account">
+		<id name="accountNo" column="accountno" />
+		<property name="accountHolderName" column="accountholdername" />
+		<property name="balance" column="balance" />
+	</class>
+</hibernate-mapping>

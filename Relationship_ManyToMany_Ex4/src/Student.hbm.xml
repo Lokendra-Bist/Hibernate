@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="bista.loken.hibernate.Student" table="Student">
+		<id name="studentId" column="sid" />
+		<property name="studentName" column="sname" />
+		<property name="marks" column="marks" />
+		<set name="course" cascade="save-update" table="student_course">  <!-- student_course is a join table -->
+			<key column="sid" />
+			<many-to-many class="bista.loken.hibernate.Course" column="cid" />
+		</set>
+	</class>
+
+</hibernate-mapping>

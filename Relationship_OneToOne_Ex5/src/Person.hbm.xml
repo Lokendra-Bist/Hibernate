@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="bista.loken.hibernate.Person" table="person">
+		<id name="personId" column="pid" />
+		<property name="personName" column="name" />
+		<property name="personAge" column="age" />
+	</class>
+
+</hibernate-mapping>

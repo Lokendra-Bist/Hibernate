@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ehcache>
+	<defaultCache
+		maxElementsInMemory="100"
+		eternal="false"
+		timeToIdleSeconds="120"
+		timeToLiveSeconds="200" />
+	
+	<cache name="bista.loken.Employee"
+		maxElementsInMemory="100"
+		eternal="false"
+		timeToIdleSeconds="30"
+		timeToLiveSeconds="30" />
+</ehcache>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="bista.loken.hibernate.Course" table="Course">
+		<id name="courseId" column="cid" /> <!-- we have to put the primary key in cid,sid in student_course table and foreign key in sid, of student and cid of course in student_course table -->
+		<property name="courseName" column="cname" /> <!-- if we write cascade="all" it delete the all the record of the all the 3 table -->
+		<set name="student" cascade="save-update" table="student_course"> <!-- student_course this is a join table name -->
+			<key column="cid" />
+			<many-to-many class="bista.loken.hibernate.Student" column="sid" />
+		</set>
+	</class>
+
+</hibernate-mapping>

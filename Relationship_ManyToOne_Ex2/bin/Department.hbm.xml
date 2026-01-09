@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="bista.loken.hibernate.Department" table="Dept">
+		<id name="deptno" column="deptno" />
+		<property name="dname" column="dname" />
+	</class>
+
+</hibernate-mapping>
